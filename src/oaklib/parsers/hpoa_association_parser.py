@@ -16,7 +16,7 @@ class HpoaAssociationParser(XafAssociationParser):
 
     subject_column: ColumnReference = field(default_factory=lambda: ColumnReference(0))
     subject_label_column: ColumnReference = field(default_factory=lambda: ColumnReference(1))
-    predicate_column: ColumnReference = None
+    predicate_column: ColumnReference = field(default_factory=lambda: ColumnReference(2))
     object_column: ColumnReference = field(default_factory=lambda: ColumnReference(3))
 
     def post_process(
